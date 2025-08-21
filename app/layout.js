@@ -22,7 +22,7 @@ const jetbrainsMono = JetBrains_Mono({
 
 // Metadata
 export const metadata = {
-  title: 'Portfolio | Nama Anda',
+  title: 'Portfolio | Rizal Ali Baba',
   description: 'Full Stack Developer Portfolio using Next.js and Tailwind CSS v4.',
 };
 
@@ -35,7 +35,7 @@ export default function RootLayout({ children }) {
           rel="stylesheet"
         />
       </head>
-      <body className={`${inter.variable} ${poppins.variable} ${jetbrainsMono.variable} overflow-x-hidden custom-cursor font-sans`}>
+      <body className={`${inter.variable} ${poppins.variable} ${jetbrainsMono.variable} overflow-x-hidden font-sans`}>
         {children}
       </body>
     </html>

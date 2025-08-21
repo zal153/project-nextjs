@@ -11,37 +11,6 @@ import Footer from "@/components/Footer";
 
 export default function Home() {
   useEffect(() => {
-    // Custom Cursor
-    const cursorDot = document.querySelector('.cursor-dot');
-    const cursorOutline = document.querySelector('.cursor-outline');
-
-    const handleMouseMove = (e) => {
-      if (cursorDot && cursorOutline) {
-        cursorDot.style.left = e.clientX - 4 + 'px';
-        cursorDot.style.top = e.clientY - 4 + 'px';
-        cursorOutline.style.left = e.clientX - 20 + 'px';
-        cursorOutline.style.top = e.clientY - 20 + 'px';
-      }
-    };
-
-    const handleMouseDown = () => {
-      if (cursorDot && cursorOutline) {
-        cursorDot.style.transform = 'scale(0.5)';
-        cursorOutline.style.transform = 'scale(0.8)';
-      }
-    };
-
-    const handleMouseUp = () => {
-      if (cursorDot && cursorOutline) {
-        cursorDot.style.transform = 'scale(1)';
-        cursorOutline.style.transform = 'scale(1)';
-      }
-    };
-
-    document.addEventListener('mousemove', handleMouseMove);
-    document.addEventListener('mousedown', handleMouseDown);
-    document.addEventListener('mouseup', handleMouseUp);
-
     // Mobile Menu Toggle
     const mobileMenuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
@@ -368,9 +337,6 @@ export default function Home() {
 
     // Cleanup function
     return () => {
-      document.removeEventListener('mousemove', handleMouseMove);
-      document.removeEventListener('mousedown', handleMouseDown);
-      document.removeEventListener('mouseup', handleMouseUp);
       window.removeEventListener('scroll', handleScroll);
       window.removeEventListener('scroll', handleBackToTopVisibility);
       window.removeEventListener('scroll', handleParallaxScroll);
@@ -397,8 +363,7 @@ export default function Home() {
   return (
     <div>
       {/* Custom Cursor */}
-      <div className="cursor-dot"></div>
-      <div className="cursor-outline"></div>
+
 
       <Navbar />
       <Hero />

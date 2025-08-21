@@ -46,30 +46,7 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
-/* Custom Cursor Styles */
-.custom-cursor {
-    cursor: none;
-}
-.cursor-dot {
-    width: 8px;
-    height: 8px;
-    background-color: var(--color-accent);
-    border-radius: 50%;
-    position: fixed;
-    pointer-events: none;
-    z-index: 9999;
-    transition: transform 0.1s;
-}
-.cursor-outline {
-    width: 40px;
-    height: 40px;
-    border: 2px solid rgba(59, 130, 246, 0.5);
-    border-radius: 50%;
-    position: fixed;
-    pointer-events: none;
-    z-index: 9998;
-    transition: all 0.15s;
-}
+
 
 /* Custom Scrollbar */
 ::-webkit-scrollbar {
